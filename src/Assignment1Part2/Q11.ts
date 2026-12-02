@@ -1,6 +1,8 @@
 let age: number = 20;
+
 if (age >= 18) {
     console.log("Eligible to vote");
-} else {
+} 
+else {
     console.log("Not eligible to vote");
 }
