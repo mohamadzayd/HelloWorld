@@ -3,18 +3,22 @@ let total: number = 0;
 let passed: number = 0;
 let failed: number = 0;
 let passingMarks: number[] = [];
+
 for (let mark of marks) {
     total += mark;
     if (mark >= 50) {
         passed++;
         passingMarks.push(mark);
-    } else {
+    } 
+    else {
         failed++;
     }
 }
+
 let average: number = total / marks.length;
-console.log("Total:", total);               // 450
-console.log("Average:", average);           // 75
-console.log("Passed:", passed);             // 5
-console.log("Failed:", failed);             // 1
+
+console.log("Total:", total);               
+console.log("Average:", average);           
+console.log("Passed:", passed);             
+console.log("Failed:", failed);             
 console.log("Passing marks:", passingMarks);

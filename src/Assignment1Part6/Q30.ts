@@ -1,8 +1,10 @@
 let number: number = 17;
 let isPrime: boolean = true;
+
 if (number <= 1) {
     isPrime = false;
-} else {
+} 
+else {
     for (let i: number = 2; i <= Math.sqrt(number); i++) {
         if (number % i === 0) {
             isPrime = false;
@@ -10,8 +12,10 @@ if (number <= 1) {
         }
     }
 }
+
 if (isPrime) {
     console.log(`${number} is prime`);
-} else {
+} 
+else {
     console.log(`${number} is not prime`);
 }
